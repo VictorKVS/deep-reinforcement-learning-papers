@@ -42,3 +42,16 @@ EXP-RL-001: сравнение Random, Greedy, epsilon-Greedy, UCB, Thompson Sam
 ## 5. Ограничения
 
 Реестр создан отдельно от оригинального README форка. Полные тексты, исходный код сторонних репозиториев и PDF не импортированы. Проверено наличие ссылок и указанных репозиториев, но полный научный обзор, анализ лицензий всех зависимостей и испытания не проведены. Дополнительные закупки: 0 ₽.
+
+## 6. Реестр подтверждённых форков VictorKVS (28.12.2026)
+
+Все четыре форка созданы владельцем через GitHub CLI. Проверка GitHub API: 4/4 PASS; каждый является публичным форком указанного upstream; ветка master. Ниже зафиксированы SHA на момент регистрации.
+
+| Форк | Upstream | SHA | Лицензия по метаданным GitHub |
+|---|---|---|---|
+| [reinforcement-learning-an-introduction](https://github.com/VictorKVS/reinforcement-learning-an-introduction) | [ShangtongZhang/reinforcement-learning-an-introduction](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) | `96bc203617a70eba6b7784a8f876aaf218b2c914` | MIT |
+| [aima-python](https://github.com/VictorKVS/aima-python) | [aimacode/aima-python](https://github.com/aimacode/aima-python) | `98a0908fc574e3ecdc8760fedbc1807135976ad8` | MIT |
+| [aima-exercises](https://github.com/VictorKVS/aima-exercises) | [aimacode/aima-exercises](https://github.com/aimacode/aima-exercises) | `cbe11b207ca58125468aa6f9f487619ca5ca5e97` | NOASSERTION — требуется отдельная проверка условий |
+| [spinningup](https://github.com/VictorKVS/spinningup) | [openai/spinningup](https://github.com/openai/spinningup) | `038665d62d569055401d91856abb287263096178` | MIT |
+
+Состояние: доступны для учебного изучения. Не проверены запуск, зависимости, тесты, безопасность и пригодность к промышленному применению. SPDX-метаданные не заменяют анализ текста лицензий. Исходные репозитории и оригинальный README не изменялись. Полные тексты книг не перенесены.
